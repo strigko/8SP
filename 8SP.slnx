@@ -1,5 +1,3 @@
 <Solution>
-  <Project Path="../8.1SP/8.1SP.csproj" />
-  <Project Path="../8.2.SP/8.2.SP.csproj" />
   <Project Path="8SP.csproj" />
 </Solution>
